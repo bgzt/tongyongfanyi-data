@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-13T16:55:00+00:00",
+  "generated_at": "2026-12-11T18:40:00+08:00",
   "tables": {
     "item_names": {
-      "version": 2,
-      "count": 7012,
-      "size": 295305,
-      "sha256": "2f96c1d0095458bc528fcca5d24be692019c97cf67953236160f404e023e8a1c",
+      "version": 3,
+      "count": 7037,
+      "size": 296175,
+      "sha256": "ed6c5486e2eb643422ccc1d8adf25d1ad663d90dba7ba5175f7366ece07b6f87",
       "file": "item_names.json"
     },
     "glossary": {
-      "version": 2,
-      "count": 3621,
-      "size": 126624,
-      "sha256": "063e60a9eb1c7455aae4dfe9dae11656d5c6124631d060f6b6e494fa90b9bc09",
+      "version": 3,
+      "count": 3637,
+      "size": 127308,
+      "sha256": "0007cba61d0fc3678f051756c36e26473ee021198ae6d962bedd8cd45578f110",
       "file": "glossary.json"
     },
     "locations": {
