@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T18:40:00+08:00",
+  "generated_at": "2026-12-11T19:08:00+08:00",
   "tables": {
     "item_names": {
       "version": 3,
@@ -10,10 +10,10 @@
       "file": "item_names.json"
     },
     "glossary": {
-      "version": 3,
-      "count": 3637,
-      "size": 127308,
-      "sha256": "0007cba61d0fc3678f051756c36e26473ee021198ae6d962bedd8cd45578f110",
+      "version": 4,
+      "count": 3638,
+      "size": 127338,
+      "sha256": "fb24a75fc09b8be7545fed0e7a7e25bc53eab5dbc7f700d360da7daf0a91f541",
       "file": "glossary.json"
     },
     "locations": {
